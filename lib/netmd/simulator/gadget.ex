@@ -12,7 +12,8 @@ defmodule NetMD.Simulator.Gadget do
   With `dummy_hcd` loaded, the gadget and a host driving it with the real
   `NetMD.Transport.Usb` can run in the same machine, so the whole stack is
   exercised over usbfs without any external hardware. This is the "both
-  sides in one VM" setup; see `vm/` and `README_VM.md`.
+  sides in one VM" setup; see
+  [`vm/README.md`](https://github.com/lawik/netmd/blob/main/vm/README.md).
 
   ## Requirements (root)
 
