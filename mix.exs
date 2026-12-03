@@ -88,7 +88,7 @@ defmodule NetMD.MixProject do
   defp deps do
     [
       {:bodge_usb, "~> 0.1.1"},
-      {:bodge_usb_gadget, "~> 0.1.0"},
+      {:bodge_usb_gadget, "~> 0.1.0", optional: true},
       {:nstandard, "~> 0.5", only: [:dev, :test], runtime: false},
       {:igniter, "~> 0.6", only: [:dev, :test]},
       {:ex_doc, "~> 0.40", only: [:dev, :test], runtime: false},
