@@ -71,6 +71,8 @@ holds disc state, so the whole library runs in-process with no USB:
 To exercise the real usbfs transport too, `NetMD.Simulator.Gadget`
 presents that same brain as an actual USB device over FunctionFS; with
 `dummy_hcd` it and a host driving `NetMD.Transport.Usb` run in one VM.
+It needs the optional `:bodge_usb_gadget` dependency, so add
+`{:bodge_usb_gadget, "~> 0.1.0"}` to your deps to use it.
 See [`vm/README.md`](vm/README.md).
 
 ## Permissions
