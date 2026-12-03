@@ -79,6 +79,8 @@
     "codepoints",
     "fullwidth",
     "halfwidth",
-    "multibyte"
+    "multibyte",
+    "enodev",
+    "eshutdown"
   ]
 }
